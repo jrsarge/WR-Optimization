@@ -1,0 +1,36 @@
+============================================================
+WORLD RECORD ROUTE OPTIMIZER - SUMMARY REPORT
+============================================================
+Generated: 2026-02-26 13:55:52
+
+ROUTE STATISTICS
+----------------------------------------
+Restaurants visited:    213 / 214
+Total walking distance: 30.07 miles (48.39 km)
+Total time:            11h 47m 21s
+Average per stop:      0.141 miles
+
+OPTIMAL START
+----------------------------------------
+Start time:     12:00 PM
+Start location: Big Dipper Sandwiches
+Reason:         Near overall centroid
+
+END POINT
+----------------------------------------
+End location:   Slackwater Pizzeria
+Finish time:    11:47 PM
+
+UNREACHABLE RESTAURANTS
+----------------------------------------
+The following 1 restaurants could not be visited
+due to time window conflicts:
+
+  - MOZZ Artisan Pizza (window: 0.0h - 9.0h from start)
+
+CONFIGURATION
+----------------------------------------
+Walking speed:  3.0 mph
+Service time:   30 seconds per stop
+
+============================================================

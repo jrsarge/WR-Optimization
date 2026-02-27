@@ -1,0 +1,214 @@
+Sequence,Restaurant,Address,Arrival Time,Distance (mi),Cumulative Distance (mi),Opens,Closes
+1,Big Dipper Sandwiches,"208 E, 500 South, Salt Lake City, UT",12:00 PM,0.204,0.204,11:00 AM,08:00 PM
+2,Argentina's Best Empanadas,"357 S, 200 East, Salt Lake City, UT",12:04 PM,0.073,0.277,10:00 AM,02:00 PM
+3,Doki Doki,"249 E 400 S, Salt Lake City, UT 84111",12:06 PM,0.071,0.349,12:00 PM,09:30 PM
+4,Hidden Oak Gourmet Creamery,"370 S 300 E, Salt Lake City, UT 84111",12:08 PM,0.081,0.43,11:00 AM,05:00 PM
+5,JJ Coffee Co,"330, 400 South, Salt Lake City, UT",12:10 PM,0.135,0.565,08:00 AM,05:00 PM
+6,Starbucks,"421 E 400 S, Salt Lake City, UT 84111",12:13 PM,0.021,0.586,05:30 AM,07:30 PM
+7,Beto's Mexican Food,"435 E, 400 South, Salt Lake City, UT",12:14 PM,0.04,0.626,12:00 AM,11:59 PM
+8,Salt Lake Coffee Break,"430 E, 400 South, Salt Lake City, UT",12:16 PM,0.124,0.75,07:00 AM,01:00 AM
+9,Jersey Mike's Subs,"510, East 400 South, Salt Lake City, UT",12:18 PM,0.032,0.782,10:00 AM,09:00 PM
+10,Cafe Rio,"532 E, 400 South, Salt Lake City, UT",12:20 PM,0.042,0.825,10:30 AM,11:00 PM
+11,Wendy's,"562, East 400 South, Salt Lake City, UT",12:21 PM,0.047,0.872,12:00 AM,11:59 PM
+12,KFC,"555 E, 400 South, Salt Lake City, UT",12:22 PM,0.024,0.896,10:00 AM,11:00 PM
+13,Burger King,"575, East 400 South, Salt Lake City, UT",12:23 PM,0.052,0.948,12:00 AM,11:59 PM
+14,Jimmy John's,"605 E, 400 South, Salt Lake City, UT",12:25 PM,0.024,0.972,10:30 AM,09:00 PM
+15,Taco Bell,"621 E, 400 South, Salt Lake City, UT",12:26 PM,0.042,1.014,12:00 AM,11:59 PM
+16,Jamba,"613, East 400 South, Salt Lake City, UT",12:27 PM,0.021,1.035,08:00 AM,09:00 PM
+17,Cafe Zupas,"613 E, 400 South, Salt Lake City, UT",12:28 PM,0.082,1.117,11:00 AM,10:00 PM
+18,GR Kitchen,"358, S 700 East, Salt Lake City, UT",12:30 PM,0.004,1.121,11:00 AM,09:00 PM
+19,Kokonut Island Grill,"358, S 700 East, Salt Lake City, UT",12:31 PM,0.119,1.241,10:30 AM,09:00 PM
+20,Hires Big H,"425 S, 700 East, Salt Lake City, UT",12:34 PM,0.029,1.269,10:30 AM,10:00 PM
+21,Litzas Pizza,"716 E, 400 South, Salt Lake City, UT",12:35 PM,0.021,1.29,11:00 AM,08:00 PM
+22,Chipotle,"734, East 400 South, Salt Lake City, UT",12:36 PM,0.114,1.405,10:45 AM,11:00 PM
+23,Del Taco,"809 E, 400 South, Salt Lake City, UT",12:39 PM,0.052,1.457,12:00 AM,11:59 PM
+24,Salt Lake Roasting Company,"820, East 400 South, Salt Lake City, UT",12:40 PM,0.231,1.687,06:30 AM,07:00 PM
+25,Big Daddy's Pizza,"170 E 800 S, Salt Lake City, UT 84111",12:45 PM,0.161,1.848,10:00 AM,04:00 AM
+26,Desert Edge Pub,"602, 500 South, Salt Lake City, UT",12:49 PM,0.054,1.902,11:30 AM,10:00 PM
+27,Happy Camper Deli & Bakery,"602, East 600 South, Salt Lake City, UT",12:51 PM,0.189,2.091,10:00 AM,08:00 PM
+28,Domino's,"702S, 700 East, Salt Lake City, UT",12:55 PM,0.037,2.128,10:00 AM,02:00 AM
+29,Banbury Cross,"678, 700 South, UT",12:56 PM,0.323,2.452,05:00 AM,05:00 PM
+30,Starbucks,"876, East 800 South, Salt Lake City, UT",1:03 PM,0.083,2.535,06:00 AM,08:00 PM
+31,Vessel Kitchen,"902 E, 900 South, Salt Lake City, UT",1:05 PM,0.024,2.558,11:00 AM,09:00 PM
+32,Dolcetti Gelato,"902 E 900 S, Salt Lake City, UT 84105",1:06 PM,0.017,2.575,11:30 AM,11:00 PM
+33,Houston TX Hot Chicken,"912, E 900 S, Salt Lake City, UT",1:07 PM,0.036,2.611,10:30 AM,12:00 AM
+34,Xing Fu Tang,"932, 900 South, Salt Lake City, UT",1:08 PM,0.007,2.619,11:00 AM,10:00 PM
+35,YAGOOT,"932, East 900 South",1:09 PM,0.038,2.656,12:00 PM,08:00 PM
+36,Protein Foundry,"951, 900 South, Salt Lake City, UT",1:10 PM,0.017,2.674,08:00 AM,06:00 PM
+37,Pie Fight,"937 E 900 S, Salt Lake City, UT 84105",1:11 PM,0.122,2.796,11:00 AM,09:00 PM
+38,Coffee Garden,"878, 900 South, Salt Lake City, UT",1:14 PM,0.314,3.11,06:00 AM,09:00 PM
+39,Caffe Expresso,"902 South, 1100 East, Salt Lake City, UT",1:21 PM,0.558,3.668,06:00 AM,07:00 PM
+40,Kyoto,"1080, 1300 South, Salt Lake City",1:32 PM,0.125,3.793,11:00 AM,02:00 PM
+41,Roots Coffee & Co.,"1386, 1100 East, Salt Lake City, UT",1:35 PM,0.459,4.251,07:00 AM,05:00 PM
+42,Monsieur Crepes,"1617, 900 East, Salt Lake City, UT",1:45 PM,0.082,4.333,09:00 AM,03:00 PM
+43,Starbucks,"1638, South 900 East, Salt Lake City, UT",1:47 PM,0.488,4.821,06:00 AM,06:00 PM
+44,Arctic Circle,"525 E 1700 S, Salt Lake City, UT 84105",1:57 PM,0.21,5.032,10:30 AM,10:00 PM
+45,Alchemy Coffee,"390E, 1700 South, Salt Lake City, UT",2:02 PM,0.457,5.488,07:00 AM,05:00 PM
+46,Gaetano's Sub Shop,"1618, State Street, Salt Lake City, UT",2:12 PM,0.043,5.531,10:00 AM,05:00 PM
+47,Arby's,"1650 S, State Street, Salt Lake City, UT",2:13 PM,0.151,5.683,10:00 AM,01:00 AM
+48,Beast from the East,"1702, Main Street, Salt Lake City, UT",2:17 PM,0.115,5.798,12:00 PM,10:00 PM
+49,Honeysuckle Coffee Company,"1588, Main St, Salt Lake City, UT",2:19 PM,0.148,5.945,07:00 AM,05:00 PM
+50,Luna Coffee and Crystals,"25A E Kensington Ave, Salt Lake City, UT",2:23 PM,0.13,6.075,08:00 AM,05:00 PM
+51,Beto's Mexican Food,"1499 S State St, Salt Lake City, UT 84115",2:26 PM,0.038,6.113,06:00 AM,02:00 AM
+52,McDonald's,"1533, State Street, Salt Lake City, UT",2:27 PM,0.266,6.379,05:00 AM,11:00 PM
+53,Little World Chinese,"1356, South State Street, Salt Lake City",2:33 PM,0.116,6.495,11:00 AM,12:00 AM
+54,Sonic,"85 East 1300 South, Salt Lake City, UT",2:36 PM,0.236,6.731,08:00 AM,12:00 AM
+55,Space Tea,"1085, South State Street, Salt Lake City, UT",2:41 PM,0.233,6.964,10:30 AM,11:00 PM
+56,Sweet Hazel & Co. Grab & Go,"1000, South Main Street, Salt Lake City, UT",2:46 PM,0.106,7.069,10:00 AM,04:00 PM
+57,Publik Coffee,"975, West Temple, Salt Lake City, UT",2:49 PM,0.192,7.261,08:00 AM,06:00 PM
+58,Blue Copper Coffee Room,"179, West 900 South, UT",2:53 PM,0.133,7.394,09:00 AM,04:00 PM
+59,Golden Gyros,"259, West 900 South, Salt Lake City, UT",2:56 PM,0.08,7.474,10:00 AM,09:00 PM
+60,Dough Miner,"945, 300 West, Salt Lake City, UT",2:58 PM,0.198,7.672,08:00 AM,02:00 PM
+61,Wendy's,"1090, South 300 West, Salt Lake City, UT",3:03 PM,0.09,7.762,06:00 AM,02:00 AM
+62,El Pollo Loco,"1120 S, 300 West, Salt Lake City, UT",3:05 PM,0.126,7.888,09:30 AM,11:00 PM
+63,Starbucks (inside Target),"1110 S 300 W, Salt Lake City, UT 84101",3:08 PM,0.291,8.179,07:00 AM,08:00 PM
+64,Burger King,"1315, 300 West, Salt Lake City, UT",3:15 PM,0.117,8.296,06:00 AM,09:00 PM
+65,Salt Egg City,"1391, South 300 West, Salt Lake City, UT",3:17 PM,0.014,8.309,07:00 AM,02:00 PM
+66,Wienerschnitzel,"1405 S 300 W, Salt Lake City, UT 84115",3:18 PM,0.05,8.359,10:00 AM,12:00 AM
+67,Thai Lake City,"1425, South 300 West, Salt Lake City, UT",3:20 PM,0.01,8.369,11:00 AM,10:00 PM
+68,Top Taco,"1427, South 300 West, Salt Lake City, UT",3:20 PM,0.74,9.109,11:00 AM,10:30 PM
+69,McDonald's,"2064 S, 300 West, Salt Lake City, UT",3:36 PM,1.317,10.426,05:00 AM,11:00 PM
+70,Picnic Cafe,"1329 S 500 E, Salt Lake City, UT 84105",4:03 PM,0.594,11.02,08:00 AM,03:00 PM
+71,Beans & Brews Coffee House,"906 S, 500 East, Salt Lake City, UT",4:15 PM,0.086,11.107,05:30 AM,08:00 PM
+72,Xiao Bao Bao,"216 E 500 S, Salt Lake City, UT 84111",4:17 PM,0.015,11.122,11:00 AM,03:00 PM
+73,Xiao Bao Bao,"416 E 900 S Suite 104, Salt Lake City, UT 84111",4:18 PM,0.004,11.126,11:00 AM,08:00 PM
+74,Mozz Pizza,"416, 900 South, Salt Lake City, UT",4:19 PM,0.031,11.156,12:00 PM,09:00 PM
+75,Atomic Biscuit,"401, East 900 South, Salt Lake City, UT",4:20 PM,0.114,11.271,08:00 AM,03:00 PM
+76,Loki Coffee,"325 E, 900 South, Salt Lake City, UT",4:22 PM,0.045,11.315,07:00 AM,05:00 PM
+77,Parea,"320, 900 South, Salt Lake City",4:24 PM,0.194,11.509,11:00 AM,08:00 PM
+78,Moochie's Cheesesteaks,"232, East 800 South, Salt Lake City, UT",4:28 PM,0.0,11.509,10:30 AM,08:30 PM
+79,Moochie's Meatballs & More! Aka Moochie's Cheesesteaks,"232, East 800 South, Salt Lake City, UT",4:29 PM,0.084,11.593,10:30 AM,08:30 PM
+80,Sushi Burrito,"180, East 800 South, Salt Lake City, UT",4:31 PM,0.008,11.601,11:00 AM,10:00 PM
+81,MiaoMiao Cafe,"808, 200 East, Salt Lake City, UT",4:32 PM,0.011,11.612,11:00 AM,09:00 PM
+82,normal ice cream,"169 E 900 S, Salt Lake City, UT 84111",4:32 PM,0.1,11.712,12:00 PM,10:00 PM
+83,La Barba Coffee & Breakfast Tacos,"155 E, 900 South, Salt Lake City, UT",4:35 PM,0.0,11.712,08:00 AM,02:00 PM
+84,La Barba Coffee,"155 E, 900 South, Salt Lake City, UT",4:35 PM,0.057,11.769,08:00 AM,02:00 PM
+85,Papa John's,"124, East 900 South, Salt Lake City, UT",4:37 PM,0.043,11.811,10:00 AM,12:00 AM
+86,Taco Bar,"919, State Street, Salt Lake City, UT",4:38 PM,0.124,11.936,10:00 AM,03:00 AM
+87,Oh Mai,"850, South State Street, Salt Lake City, UT",4:41 PM,0.049,11.984,11:00 AM,09:00 PM
+88,Taco Time,"810, South State Street, Salt Lake City, UT",4:43 PM,0.044,12.029,10:00 AM,09:00 PM
+89,Tacos Don Rafa,"798, South State Street, Salt Lake City, UT",4:44 PM,0.042,12.071,10:00 AM,12:00 AM
+90,Wild Pepper Pizza,"777, South State Street, Salt Lake City, UT",4:45 PM,0.169,12.24,10:00 AM,04:00 AM
+91,Curry Fried Chicken,"660, South State Street, Salt Lake City, UT",4:49 PM,0.061,12.301,12:30 PM,09:30 PM
+92,Koi Dessert Bar,"655 S State St, Salt Lake City, UT 84111",4:51 PM,0.157,12.458,04:00 PM,11:00 PM
+93,Bonnie & Clyde's,"611, South Main Street, Salt Lake City, UT",4:55 PM,0.09,12.548,08:00 AM,08:00 PM
+94,Millcreek Coffee Roasters,"657, South Main Street, Salt Lake City, UT",4:57 PM,0.169,12.717,08:00 AM,02:00 PM
+95,Raw Bean Coffee,"611, West Temple, Salt Lake City, UT",5:01 PM,0.218,12.935,06:30 AM,06:00 PM
+96,Starbucks,"224, West 600 South, Salt Lake City, UT",5:06 PM,0.123,13.058,05:00 AM,09:00 PM
+97,Alberto's,"511, South 300 West, Salt Lake City, UT",5:09 PM,0.111,13.169,07:00 AM,11:00 PM
+98,McDonald's,"210, 500 South, Salt Lake City, UT",5:11 PM,0.071,13.239,12:00 AM,11:59 PM
+99,Starbucks,"150 W 500 S, Salt Lake City, UT 84101",5:13 PM,0.152,13.392,06:30 AM,03:00 PM
+100,Street Tacos,"243 W, 400 South, Salt Lake City, UT",5:17 PM,0.19,13.582,10:00 AM,05:00 AM
+101,Thani Bowl,"365, 400 South, Salt Lake City, UT",5:21 PM,0.154,13.735,11:00 AM,04:00 PM
+102,Don Joaquin,423 W 300 S Salt Lake City,5:25 PM,0.018,13.753,11:00 AM,11:00 PM
+103,Taste of Philly,"423, West 300 South, Salt Lake City, UT",5:26 PM,0.115,13.868,10:30 AM,09:00 PM
+104,The Rose Establishment,"235, South 400 West, Salt Lake City, UT",5:28 PM,0.103,13.972,08:00 AM,03:00 PM
+105,Laan Na Thai,"336, W Broadway, Salt Lake City",5:31 PM,0.008,13.979,12:00 PM,09:00 PM
+106,Bruges Waffles and Frites,"336, West 300 South, Salt Lake City, UT",5:32 PM,0.019,13.999,09:00 AM,09:00 PM
+107,Carlucci's,"282 S, 300 West, Salt Lake City, UT",5:32 PM,0.213,14.212,08:30 AM,04:00 PM
+108,Capo Gelateria,"260 S 200 W, Salt Lake City, UT 84101",5:37 PM,0.169,14.381,11:00 AM,10:00 PM
+109,Cupla Coffee,"77, West 200 South, Salt Lake City, UT",5:41 PM,0.075,14.456,07:00 AM,07:00 PM
+110,Blue Iguana,"165, South West Temple, Salt Lake City",5:43 PM,0.01,14.466,11:00 AM,10:00 PM
+111,Benihana,"165, South West Temple, Salt Lake City, UT",5:44 PM,0.07,14.536,11:00 AM,11:00 PM
+112,Siegfried's Delicatessen,"20 West, 200 South, Salt Lake City, UT",5:46 PM,0.064,14.6,09:00 AM,09:00 PM
+113,Three Pines Coffee,"165, Main Street, Salt Lake City, UT",5:47 PM,0.011,14.611,08:00 AM,05:00 PM
+114,Eva's Bakery,"155, Main Street",5:48 PM,0.037,14.648,07:30 AM,03:30 PM
+115,Tin Angel Cafe,"131 South Main Street, Salt Lake City, Utah 84111",5:49 PM,0.028,14.676,05:30 PM,08:00 PM
+116,Antica Roma,"132 S, Main Street, Salt Lake City, UT",5:51 PM,0.018,14.694,05:00 PM,09:00 PM
+117,Tamarind,"120, Main Street, Salt Lake City, UT",5:51 PM,0.058,14.753,11:00 AM,09:00 PM
+118,Starbucks,"80, South Main Street, Salt Lake City, UT",5:53 PM,0.009,14.762,05:00 AM,09:00 PM
+119,Subway,"18, West 100 South, Salt Lake City, UT",5:54 PM,0.055,14.817,08:00 AM,09:00 PM
+120,Alpha Coffee Cafe,"111 S Main St, Salt Lake City, UT 84111",5:55 PM,0.052,14.869,08:30 AM,03:30 PM
+121,Rockwell Ice Cream,"115 Regent St Suite 115 A, Salt Lake City, UT 84111",5:57 PM,0.021,14.89,01:00 PM,11:00 PM
+122,Honest Eatery,"115, S Regent Street, Salt Lake City, UT",5:58 PM,0.044,14.934,08:00 AM,04:00 PM
+123,Pretty Bird,"146, Regent Street, Salt Lake City, UT",5:59 PM,0.015,14.949,11:00 AM,10:00 PM
+124,Maize,"151, S Regent Street, Salt Lake City, UT",6:00 PM,0.004,14.953,11:00 AM,09:00 PM
+125,Urban Gyro & Chicken,"153, S Regent Street, Salt Lake City, UT",6:01 PM,0.116,15.068,11:00 AM,09:30 PM
+126,The Cheesecake Factory,"65 S, Regent Street, Salt Lake City, UT",6:03 PM,0.023,15.091,11:00 AM,11:00 PM
+127,Cafe Rio,"51 S, Main Street, Salt Lake City, UT",6:04 PM,0.032,15.122,10:30 AM,10:00 PM
+128,Vitality Bowls,"51 S Main St #140, Salt Lake City, UT 84111",6:05 PM,0.028,15.151,10:00 AM,10:00 PM
+129,Eclair French Pastry,"50 S Main St Suite 140A, Salt Lake City, UT 84102",6:07 PM,0.021,15.172,10:00 AM,09:00 AM
+130,Haagen Daz Ice Cream,"51 S Main St, Salt Lake City, UT 84101",6:07 PM,0.035,15.207,11:30 AM,10:00 PM
+131,J Dawg's,"50 E, South Temple, Salt Lake City, UT",6:09 PM,0.029,15.235,11:00 AM,09:00 PM
+132,Costa Vida,"60 E, South Temple, Salt Lake City, UT",6:10 PM,0.014,15.249,10:30 AM,09:00 PM
+133,Chick-fil-A,"28, State Street, Salt Lake City, UT",6:10 PM,0.009,15.258,07:00 AM,09:00 PM
+134,Kneaders Bakery & Cafe,"28 S, State Street, Salt Lake City, UT",6:11 PM,0.005,15.264,08:00 AM,09:00 PM
+135,Osaka Japan,"28 State St SPACE FC102, Salt Lake City, UT 84111",6:12 PM,0.005,15.268,11:00 AM,07:00 PM
+136,Great Steak,"28, State Street, Salt Lake City, UT",6:12 PM,0.004,15.272,11:00 AM,07:15 PM
+137,Jeeva's,"28, State Street, Salt Lake City, UT",6:13 PM,0.004,15.277,10:00 AM,09:00 PM
+138,Popeyes,"28 S State St Fc 105, Salt Lake City, UT 84111",6:14 PM,0.007,15.284,10:00 AM,09:00 PM
+139,McDonald's,"36, State Street, Salt Lake City, UT",6:14 PM,0.01,15.294,06:30 AM,09:00 PM
+140,Taste of Red Iguana,"28, State Street, Salt Lake City, UT",6:15 PM,0.006,15.3,11:00 AM,09:00 PM
+141,Zimbu,"28 S State St, Salt Lake City, UT 84111",6:15 PM,0.006,15.306,11:00 AM,09:00 PM
+142,Sbarro,"28 S, State Street, Salt Lake City, UT",6:16 PM,0.002,15.309,11:00 AM,08:00 PM
+143,Roxberry Juice,"28 State St #114, Salt Lake City, UT 84111",6:17 PM,0.005,15.314,10:00 AM,09:00 PM
+144,Shake Shack,"28 S, State Street, Salt Lake City, UT",6:17 PM,0.016,15.33,10:00 AM,09:00 PM
+145,Subway,"28, South Street, Salt Lake City, UT",6:18 PM,0.009,15.339,10:00 AM,09:00 PM
+146,Johnny Rockets,"36 S, State Street, Salt Lake City, UT",6:19 PM,0.011,15.35,11:00 AM,09:00 PM
+147,Vitality Bowls,"51, City Creek Center, Salt Lake City, UT",6:19 PM,0.097,15.446,10:00 AM,10:00 AM
+148,Just Burgers,"135 E 100 S, Salt Lake City, UT 84111",6:22 PM,0.208,15.655,11:00 AM,08:00 PM
+149,The People's Coffee,"177 E 200 S, Salt Lake City, UT 84111",6:27 PM,0.115,15.769,08:00 AM,07:00 PM
+150,Roctaco,"248 S, Edison Street, Salt Lake City, UT",6:29 PM,0.088,15.857,11:00 AM,10:00 PM
+151,Buzzed Coffeehouse,"265 S State St Suite 113, Salt Lake City, UT 84111",6:32 PM,0.033,15.891,07:00 AM,05:00 PM
+152,Monkeywrench,"53 E Gallivan Ave, Salt Lake City, UT 84111",6:33 PM,0.031,15.921,12:00 PM,11:00 PM
+153,Cup Bop,"45 E Broadway, Salt Lake City, UT 84111",6:34 PM,0.059,15.981,10:30 AM,09:00 PM
+154,Kafe Mamai,"47E, Gallivan Avenue, Salt Lake City, UT",6:36 PM,0.052,16.032,11:00 AM,09:00 PM
+155,Boba Guru,"55, 300 South, Salt Lake City",6:37 PM,0.023,16.055,10:00 AM,09:00 PM
+156,Ramen 930,"45 E Broadway, Salt Lake City, UT 84111",6:38 PM,0.03,16.085,10:30 AM,09:00 PM
+157,Rich's Burgers 'N Grub,"30, Broadway, Salt Lake City, UT",6:39 PM,0.035,16.12,11:00 AM,12:00 AM
+158,Jimmy John's,"14 E, Broadway, Salt Lake City, UT",6:40 PM,0.013,16.133,09:30 AM,07:00 PM
+159,LemonShark Poke,"6, East Broadway, Salt Lake City",6:41 PM,0.039,16.172,11:00 AM,08:30 PM
+160,Salt Lake Litty Street Tacos,"300 S Main St, Salt Lake City, UT 84111",6:42 PM,0.022,16.194,05:00 PM,02:00 AM
+161,caffe dbolla,"299, South Main, Salt Lake City, UT",6:43 PM,0.063,16.257,10:00 AM,06:00 PM
+162,Shawarma Shack,"268, Main Street, Salt Lake City, UT",6:45 PM,0.147,16.404,12:00 PM,12:00 AM
+163,The Robin's Nest,"83, East 300 South, Salt Lake City, UT",6:49 PM,0.018,16.422,11:30 AM,02:30 PM
+164,Beans & Brews Coffee House,"268, South State Street, Salt Lake City, UT",6:49 PM,0.101,16.523,05:30 AM,07:00 PM
+165,Pie Hole,"344, South State Street, Salt Lake City, UT",6:52 PM,0.053,16.576,11:00 AM,03:00 AM
+166,Santo Taco,"380, State Street, Salt Lake City, UT",6:54 PM,0.121,16.697,11:00 AM,03:00 AM
+167,Apollo Burger,"379, South Main Street, Salt Lake City, UT",6:56 PM,0.378,17.075,07:00 AM,12:00 AM
+168,Tenet Downtown,"250, E 300 South, Salt Lake City, UT",7:04 PM,0.033,17.108,08:00 AM,01:00 PM
+169,From The Ground Up Coffee,"239 E, 300 South, Salt Lake City, UT",7:06 PM,0.069,17.177,09:00 AM,05:00 PM
+170,Salt & Olive,"270, South 300 East, Salt Lake City, UT",7:08 PM,0.003,17.18,11:30 AM,10:30 PM
+171,Midway Coffee,"270 S 300 E, Salt Lake City, UT 84111",7:08 PM,0.183,17.363,07:30 AM,06:30 PM
+172,Crown Burger,"363, 200 South, Salt Lake City, UT",7:12 PM,0.04,17.404,10:00 AM,09:00 PM
+173,Free Wheeler Pizza,"150 S 400 E, Salt Lake City, UT 84111",7:14 PM,0.106,17.509,11:00 AM,12:00 AM
+174,House Of Corn,"414, 200 South, Salt Lake City, UT",7:16 PM,0.14,17.649,11:00 AM,09:00 PM
+175,Greek Souvlaki,"402 E, 300 South, Salt Lake City, UT",7:19 PM,0.16,17.809,11:00 AM,10:00 PM
+176,Buds,"509 E 300 S, Salt Lake City, UT 84102",7:23 PM,0.179,17.988,11:00 AM,05:00 PM
+177,Oasis Cafe,"151, 500 East, Salt Lake City, UT",7:27 PM,0.2,18.188,08:00 AM,09:00 PM
+178,Kahve Cafe,"57 S 600 E, Salt Lake City, UT 84102",7:32 PM,0.176,18.364,08:00 AM,05:00 PM
+179,Holy Water,"712, 100 South, Salt Lake City, UT",7:36 PM,0.221,18.585,08:00 AM,03:30 PM
+180,McDonald's,"242, 700 East, Salt Lake City, UT",7:41 PM,0.387,18.972,06:00 AM,01:00 AM
+181,Starbucks,"455, South 500 East, Salt Lake City, UT",7:49 PM,0.721,19.693,06:00 AM,08:00 PM
+182,Crave Cookies,"20 E 600 S #102, Salt Lake City, UT 84111",8:04 PM,0.765,20.458,10:30 AM,11:00 PM
+183,Domino's,"481, East South Temple, Salt Lake City, UT",8:20 PM,0.013,20.471,10:00 AM,01:00 AM
+184,Einstein Bros. Bagels,"481, East South Temple, Salt Lake City, UT",8:20 PM,0.821,21.292,06:00 AM,02:00 PM
+185,Nordstrom Ebar,"55 S W Temple St, Salt Lake City, UT 84101",8:37 PM,0.033,21.325,09:00 AM,09:00 PM
+186,Salt Stone,"75 S. West Temple, Salt Lake City, UT 84101",8:38 PM,0.038,21.363,05:00 PM,09:00 PM
+187,Starbucks,"75, West Temple, Salt Lake City, UT",8:40 PM,0.045,21.408,06:00 AM,06:00 PM
+188,The Ivy,"55 W, 100 South, Salt Lake City, UT",8:41 PM,2.272,23.679,10:00 AM,01:00 PM
+189,Momo's Cheesecake,"29 E 400 S, Salt Lake City, UT 84111",9:27 PM,0.869,24.548,03:00 PM,09:30 PM
+190,Sweet Retreat,"45 W S Temple St, Salt Lake City, UT 84101",9:45 PM,1.599,26.147,10:00 AM,08:00 PM
+191,Little Caesars,"1095 E, 500 South, Salt Lake City, UT",10:17 PM,1.69,27.837,10:00 AM,12:00 AM
+192,Shim,"238 S, Main Street, Salt Lake City, UT",10:52 PM,0.634,28.47,09:00 PM,12:00 AM
+193,Costa Vida,"171 S, Rio Grande Street, Salt Lake City, UT",11:05 PM,0.022,28.493,10:30 AM,09:00 PM
+194,The Bruce Scottish Pub,"169, South Rio Grande Street, Salt Lake City, UT",11:06 PM,0.019,28.512,11:00 AM,01:00 AM
+195,Skinny Fats,"153, S Rio Grande Street, Salt Lake City, UT",11:07 PM,0.004,28.516,11:00 AM,11:00 PM
+196,Blaze Of Thunder,"153, S Rio Grande Street, Salt Lake City, UT",11:07 PM,0.003,28.519,11:00 AM,11:00 PM
+197,Lamb & Feta,"153, S Rio Grande Street, Salt Lake City, UT",11:08 PM,0.004,28.523,11:00 AM,11:00 PM
+198,Colossal Lobster,"153, S Rio Grande Street, Salt Lake City, UT",11:08 PM,0.651,29.175,11:00 AM,11:00 PM
+199,Dangerous Pretzel,"352, West 600 South, Salt Lake City, UT",11:22 PM,0.092,29.267,11:00 AM,09:00 PM
+200,Subway,"311, West 600 South, Salt Lake City, UT",11:24 PM,0.229,29.496,12:00 AM,11:59 PM
+201,RubySnap Fresh Cookies,"770 S 300 W, Salt Lake City, UT 84101",11:29 PM,0.032,29.528,09:00 AM,07:00 PM
+202,Roots Coffee & Co.,"774, South 300 West, Salt Lake City, UT",11:31 PM,0.258,29.786,07:00 AM,05:00 PM
+203,El Viroleno,"471, West 800 South, Salt Lake City, UT",11:36 PM,0.165,29.951,09:00 AM,09:00 PM
+204,Marcato Kitchen,"545 West 700 S, Salt Lake City, UT 84101",11:40 PM,0.003,29.954,11:00 AM,09:00 PM
+205,Shwe Letyar Sushi,"545 West 700 S, Salt Lake City, UT 84101",11:41 PM,0.005,29.959,11:00 AM,09:00 PM
+206,Deadpan Sandwich,"545 West 700 S #106, Salt Lake City, UT 84101",11:41 PM,0.006,29.965,11:00 AM,09:00 PM
+207,Chunky & Co,"Inside Woodbine Foodhall, 575 West 700 S, Salt Lake City, UT 84101",11:42 PM,0.002,29.967,11:00 AM,09:00 PM
+208,Doms Burger,"545 West 700 S, Salt Lake City, UT 84101",11:42 PM,0.002,29.97,11:00 AM,09:00 PM
+209,Tosh’s Ramen Express,"545 West 700 S, Salt Lake City, UT 84101",11:43 PM,0.007,29.976,11:00 AM,09:00 PM
+210,Old Cuss,"545 West 700 S, Salt Lake City, UT 84101",11:44 PM,0.007,29.983,08:00 AM,08:00 PM
+211,Salt City Barbecue,"545 West 700 S, Salt Lake City, UT 84101",11:44 PM,0.003,29.986,11:00 AM,09:00 PM
+212,Caracas Dog,"545 West 700 S, Salt Lake City, UT 84101",11:45 PM,0.082,30.068,11:00 AM,09:00 PM
+213,Slackwater Pizzeria,"684, South 500 West, Salt Lake City, UT",11:47 PM,0.0,30.068,10:00 AM,09:00 PM
